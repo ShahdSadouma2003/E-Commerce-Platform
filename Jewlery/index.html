@@ -1,0 +1,740 @@
+<!-- Full Website -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jewelry Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="images/logo2.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-top-bar">
+            <span>Welcome to our online store</span>
+        </div>
+        <nav class="navigation">
+            <a href="#" class="logo">
+                <img src="images/images/logo.webp" alt="Logo" />
+            </a>
+            <label for="menu-btn" class="menu-icon">
+                <span class="nav-icon"></span>
+            </label>
+            <ul class="menu">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#category">Category</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+            <div class="right-nav">
+                <a href="#" class="nav-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#" class="nav-user">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="nav-cart" id="cart-toggle">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <a href="login.html" class="nav-login btn">Login</a>
+                <a href="signup.html" class="nav-signup btn">Signup</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="main-banner">
+        <div class="main-banner-box">
+            <img src="images/images/banner_1.webp" alt="Banner 1" />
+            <div class="main-banner-text">
+                <h1>Family Jewelry Collection</h1>
+                <p>Designer Jewelry, Necklaces, Bracelets, Earrings</p>
+                <a href="#">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="what-we-provide">
+    <div class="w-info-box">
+        <div class="w-info-icon">
+            <i class="fa-solid fa-plane"></i>
+        </div>
+        <div class="w-info-text">
+            <strong>Free Shipping</strong>
+            <p>Lorem, ipsum dolor sit.</p>
+        </div>
+    </div>
+
+    <div class="w-info-box">
+        <div class="w-info-icon">
+            <i class="fa-solid fa-comments"></i>
+        </div>
+        <div class="w-info-text">
+            <strong>Support 24/7</strong>
+            <p>Lorem, ipsum dolor sit.</p>
+        </div>
+    </div>
+
+    <div class="w-info-box">
+        <div class="w-info-icon">
+            <i class="fa-regular fa-credit-card"></i>
+        </div>
+        <div class="w-info-text">
+            <strong>100% Payment Secure</strong>
+            <p>Lorem, ipsum dolor sit.</p>
+        </div>
+    </div>
+</section>
+
+    <section class="product-grid-half">
+        <div class="product-grid-box product-grid-box-2">
+            <img src="images/images/box1.webp" alt="Wedding Ring" />
+            <div class="product-grid-text">
+                <span>Beautiful</span>
+                <strong>Wedding Ring</strong>
+                <a href="#">Shop Now</a>
+            </div>
+        </div>
+
+        <div class="product-grid-box product-grid-box-1">
+            <img src="images/images/box2.webp" alt="Wedding Ring" />
+            <div class="product-grid-text">
+                <span>Beautiful</span>
+                <strong>Wedding Ring</strong>
+                <a href="#">Shop Now</a>
+            </div>
+        </div>
+
+        <div class="product-grid-box product-grid-box-3">
+            <img src="images/images/box3.webp" alt="Wedding Ring" />
+            <div class="product-grid-text">
+                <span>Beautiful</span>
+                <strong>Wedding Ring</strong>
+                <a href="#">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="new_product">
+        <div class="new-product-heading">
+            <h2>Our Products</h2>
+            <p>Add our products to your weekly lineup</p>
+        </div>
+        <div class="new-product-container">
+            <div class="swiper mySwiperNewProduct">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-1.webp" alt="Ring for women" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="1"
+                                    data-product-name="Ring for women"
+                                    data-product-price="20.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Ring for women</a>
+                                <span>$20.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-2.webp" alt="Necklace for women" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="2"
+                                    data-product-name="Necklace for women"
+                                    data-product-price="30.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Necklace for women</a>
+                                <span>$30.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-3.webp" alt="Bracelet for women" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="3"
+                                    data-product-name="Bracelet for women"
+                                    data-product-price="25.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Bracelet for women</a>
+                                <span>$25.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-4.webp" alt="Earrings for women" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="4"
+                                    data-product-name="Earrings for women"
+                                    data-product-price="15.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Earrings for women</a>
+                                <span>$15.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-5.webp" alt="Ring for women" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="5"
+                                    data-product-name="Ring for women"
+                                    data-product-price="10.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Ring for women</a>
+                                <span>$10.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-6.webp" alt="Choker Necklace" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="6"
+                                    data-product-name="Choker Necklace"
+                                    data-product-price="22.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Choker Necklace</a>
+                                <span>$22.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-product-box">
+                            <a href="#" class="new-product-img">
+                                <img src="images/images/product-7.webp" alt="Gold Bracelet" />
+                                <span> New </span>
+                                <button
+                                    class="new-product-cart-btn"
+                                    data-product-id="7"
+                                    data-product-name="Gold Bracelet"
+                                    data-product-price="40.00"
+                                >
+                                    <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                                </button>
+                            </a>
+                            <div class="new-product-text">
+                                <a href="#" class="new-product-title">Gold Bracelet</a>
+                                <span>$40.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category" id="category">
+        <div class="category-container">
+            <a href="ring.html" class="category-box">
+                <img src="images/images/img1-middle.webp" alt="Ring" />
+                <strong>Ring</strong>
+            </a>
+            <a href="Earrings.html" class="category-box">
+                <img src="images/images/img2-middle.webp" alt="Earrings" />
+                <strong>Earrings</strong>
+            </a>
+            <a href="Necklace.html" class="category-box">
+                <img src="images/images/img3-middle.webp" alt="Necklace" />
+                <strong>Necklace</strong>
+            </a>
+            <a href="Bracelets.html" class="category-box">
+                <img src="images/images/img4-middle.webp" alt="Bracelets" />
+                <strong>Bracelets</strong>
+            </a>
+        </div>
+    </section>
+
+    <section id="featured_products">
+        <div class="new-product-heading" id="products">
+            <h2>Featured Products</h2>
+            <p>Add our featured products to your weekly lineup</p>
+        </div>
+        <div class="feature-product-container">
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-6.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="8"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-7.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="9"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-8.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="10"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-9.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="11"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-10.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="12"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-11.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="13"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-12.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="14"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-13.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="15"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-14.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="16"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+            <div class="new-product-box">
+                <a href="#" class="new-product-img">
+                    <img src="images/images/product-15.webp" alt="FaceWash for women" />
+                    <span> New </span>
+                    <button
+                        class="new-product-cart-btn"
+                        data-product-id="17"
+                        data-product-name="FaceWash for women"
+                        data-product-price="20.00"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+                    </button>
+                </a>
+                <div class="new-product-text">
+                    <a href="#" class="new-product-title">FaceWash for women</a>
+                    <span>$20.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="client-heading">
+            <h3>Testimonials</h3>
+            <p>What they say</p>
+        </div>
+
+        <div class="client-box-container">
+            <div class="swiper mySwiperTestimonials">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="client-profile">
+                            <img src="images/images/t1.jpg" alt="client" />
+                            <div class="profile-text">
+                                <strong>Adward James</strong>
+                                <span>Client</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Perspiciatis repellendus quibusdam quis, veniam, vero totam,
+                            dolor provident odit reiciendis adipisci suscipit! Deleniti
+                            tempora sint voluptate consectetur inventore! Esse, assumenda
+                            quis.
+                        </p>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="client-profile">
+                            <img src="images/images/t1.jpg" alt="client" />
+                            <div class="profile-text">
+                                <strong>Adward James</strong>
+                                <span>Client</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Perspiciatis repellendus quibusdam quis, veniam, vero totam,
+                            dolor provident odit reiciendis adipisci suscipit! Deleniti
+                            tempora sint voluptate consectetur inventore! Esse, assumenda
+                            quis.
+                        </p>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="client-profile">
+                            <img src="images/images/t1.jpg" alt="client" />
+                            <div class="profile-text">
+                                <strong>Adward James</strong>
+                                <span>Client</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Perspiciatis repellendus quibusdam quis, veniam, vero totam,
+                            dolor provident odit reiciendis adipisci suscipit! Deleniti
+                            tempora sint voluptate consectetur inventore! Esse, assumenda
+                            quis.
+                        </p>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="client-profile">
+                            <img src="images/images/t1.jpg" alt="client" />
+                            <div class="profile-text">
+                                <strong>Adward James</strong>
+                                <span>Client</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Perspiciatis repellendus quibusdam quis, veniam, vero totam,
+                            dolor provident odit reiciendis adipisci suscipit! Deleniti
+                            tempora sint voluptate consectetur inventore! Esse, assumenda
+                            quis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <div class="blog-heading">
+            <h3>Latest Blogs</h3>
+            <span>There are latest blog posts</span>
+        </div>
+
+        <div class="blog-container">
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="images/images/blog-img1.webp" alt="blog" />
+                </div>
+                <div class="blog-text">
+                    <span>19 May 2024 / Jewelry</span>
+                    <a href="#" class="blog-title">Best Family Jewelry Collection</a>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-company-box">
+      <div class="Logo">
+        <img src="C:\Users\Shahd\Desktop\Work\Uneeq Intern - Web Development\E Commece Platform\Jewlery\images\images\logo.webp" alt="Logo" />
+      </div>
+      <p>Your brand description or slogan goes here. Short, clear, and catchy.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-link-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-link-box">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; 2025 Your Company Name. All rights reserved.</span>
+    <span>Designed by Shahd - Sadouma</span>
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="JavaScript/swiper-init.js"></script>
+    <script src="JavaScript/functions.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cartCountSpan = document.getElementById('cart-count');
+            const addToCartButtons = document.querySelectorAll('.new-product-cart-btn');
+
+            function updateCartCount() {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                let totalItems = 0;
+                cart.forEach(item => {
+                    totalItems += item.quantity;
+                });
+                cartCountSpan.textContent = totalItems;
+            }
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    const productId = event.target.dataset.productId;
+                    const productName = event.target.dataset.productName;
+                    const productPrice = parseFloat(event.target.dataset.productPrice);
+
+                    if (productId && productName && productPrice) {
+                        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                        let existingItem = cart.find(item => item.id === productId);
+
+                        if (existingItem) {
+                            existingItem.quantity++;
+                        } else {
+                            cart.push({
+                                id: productId,
+                                name: productName,
+                                price: productPrice,
+                                quantity: 1
+                            });
+                        }
+
+                        localStorage.setItem('cart', JSON.stringify(cart));
+                        updateCartCount();
+                    }
+                });
+            });
+
+            updateCartCount(); // Initialize cart count on page load
+        });
+    </script>
+</body>
+</html>
